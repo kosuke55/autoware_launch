@@ -52,9 +52,9 @@
       check_clothoid_path_lane_departure: true  # enable lane departure check for clothoid path
 
       # search start pose backward
-      enable_back: true
+      enable_back: false
       # Planner priority list. Example: ["SHIFT", "GEOMETRIC", "CLOTHOID"]
-      search_priority: ["SHIFT", "GEOMETRIC"]
+      search_priority: ["SHIFT", "GEOMETRIC", "CLOTHOID"]
       # Search policy: "planner_priority" or "distance_priority"
       search_policy: "planner_priority"
       max_back_distance: 20.0
